@@ -1,0 +1,10 @@
+model,condition,frozen,trainable,delta (tr-fz)
+CM-GAN,pretrained,0.008,0.01,0.002
+CM-GAN,fine-tuned,0.006,0.01,0.004
+CM-GAN,SNR-trained,0.008,0.012,0.004
+MP-SENet,pretrained,0.008,0.01,0.002
+MP-SENet,fine-tuned,0.01,0.01,0.0
+MP-SENet,SNR-trained,0.015,0.01,-0.005
+Fast-FullSubNet,pretrained,0.01,0.01,0.0
+Fast-FullSubNet,fine-tuned,0.01,0.01,0.0
+Fast-FullSubNet,SNR-trained,0.01,0.01,0.0

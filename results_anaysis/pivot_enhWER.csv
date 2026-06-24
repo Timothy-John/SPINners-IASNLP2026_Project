@@ -1,0 +1,7 @@
+whisper,model,pretrained,fine-tuned,SNR-trained
+frozen,CM-GAN,0.008,0.006,0.008
+frozen,MP-SENet,0.008,0.01,0.015
+frozen,Fast-FullSubNet,0.01,0.01,0.01
+trainable,CM-GAN,0.01,0.01,0.012
+trainable,MP-SENet,0.01,0.01,0.01
+trainable,Fast-FullSubNet,0.01,0.01,0.01

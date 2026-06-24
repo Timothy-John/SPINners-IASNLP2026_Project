@@ -1,0 +1,836 @@
+*************WHISPER-FROZEN***************
+
+############### CM-GAN ###############
+[F1] CM-GAN inference: 100%
+ 40/40 [00:27<00:00,  2.48it/s]
+
+==== [F1] CM-GAN | pretrained | VB test ====
+SE (means):
+  SNR      noisy=8.799  enhanced=21.281
+  SI-SDR   noisy=8.793  enhanced=21.287
+  STOI     noisy=0.925  enhanced=0.956
+  PESQ     noisy=2.198  enhanced=3.525
+  ASR[clean   ] WER=0.006 CER=0.001 EM=0.950
+  ASR[noisy   ] WER=0.008 CER=0.002 EM=0.925
+  ASR[enhanced] WER=0.008 CER=0.002 EM=0.925
+[F3] CM-GAN SNR=1dB: 100%
+ 40/40 [00:21<00:00,  3.09it/s]
+  SNR= 1dB | enh: SI-SDR=11.68 PESQ=2.100 STOI=0.892 | enhWER=0.046
+[F3] CM-GAN SNR=3dB: 100%
+ 40/40 [00:20<00:00,  3.34it/s]
+  SNR= 3dB | enh: SI-SDR=13.01 PESQ=2.175 STOI=0.905 | enhWER=0.025
+[F3] CM-GAN SNR=5dB: 100%
+ 40/40 [00:20<00:00,  3.43it/s]
+  SNR= 5dB | enh: SI-SDR=14.60 PESQ=2.379 STOI=0.915 | enhWER=0.017
+[F3] CM-GAN SNR=8dB: 100%
+ 40/40 [00:20<00:00,  3.46it/s]
+  SNR= 8dB | enh: SI-SDR=16.91 PESQ=2.786 STOI=0.931 | enhWER=0.008
+[F3] CM-GAN SNR=13dB: 100%
+ 40/40 [00:20<00:00,  3.50it/s]
+  SNR=13dB | enh: SI-SDR=20.50 PESQ=3.115 STOI=0.949 | enhWER=0.006
+[F3] CM-GAN SNR=18dB: 100%
+ 40/40 [00:20<00:00,  3.49it/s]
+  SNR=18dB | enh: SI-SDR=23.16 PESQ=3.567 STOI=0.958 | enhWER=0.006
+[F3] CM-GAN SNR=21dB: 100%
+ 40/40 [00:20<00:00,  3.50it/s]
+  SNR=21dB | enh: SI-SDR=25.48 PESQ=3.726 STOI=0.961 | enhWER=0.006
+[F2] Fine-tuning CM-GAN on 400 VB-DEMAND train clips (1 epoch(s), bs=4) ...
+epoch 1/1: 100%
+ 100/100 [00:23<00:00,  3.97it/s]
+    step 50  loss 0.0674
+    step 100  loss 0.0558
+[F1] CM-GAN inference: 100%
+ 40/40 [00:28<00:00,  2.48it/s]
+
+==== [F1] CM-GAN | fine-tuned | VB test ====
+SE (means):
+  SNR      noisy=8.799  enhanced=20.919
+  SI-SDR   noisy=8.793  enhanced=20.903
+  STOI     noisy=0.925  enhanced=0.956
+  PESQ     noisy=2.198  enhanced=3.461
+  ASR[clean   ] WER=0.006 CER=0.001 EM=0.950
+  ASR[noisy   ] WER=0.008 CER=0.002 EM=0.925
+  ASR[enhanced] WER=0.006 CER=0.001 EM=0.950
+[F3] CM-GAN SNR=1dB: 100%
+ 40/40 [00:20<00:00,  3.45it/s]
+  SNR= 1dB | enh: SI-SDR=11.40 PESQ=2.043 STOI=0.891 | enhWER=0.046
+[F3] CM-GAN SNR=3dB: 100%
+ 40/40 [00:20<00:00,  3.49it/s]
+  SNR= 3dB | enh: SI-SDR=12.72 PESQ=2.224 STOI=0.905 | enhWER=0.031
+[F3] CM-GAN SNR=5dB: 100%
+ 40/40 [00:20<00:00,  3.49it/s]
+  SNR= 5dB | enh: SI-SDR=14.90 PESQ=2.481 STOI=0.918 | enhWER=0.013
+[F3] CM-GAN SNR=8dB: 100%
+ 40/40 [00:20<00:00,  3.50it/s]
+  SNR= 8dB | enh: SI-SDR=16.70 PESQ=2.747 STOI=0.928 | enhWER=0.013
+[F3] CM-GAN SNR=13dB: 100%
+ 40/40 [00:20<00:00,  3.50it/s]
+  SNR=13dB | enh: SI-SDR=20.44 PESQ=3.188 STOI=0.947 | enhWER=0.008
+[F3] CM-GAN SNR=18dB: 100%
+ 40/40 [00:20<00:00,  3.50it/s]
+  SNR=18dB | enh: SI-SDR=23.84 PESQ=3.559 STOI=0.957 | enhWER=0.006
+[F3] CM-GAN SNR=21dB: 100%
+ 40/40 [00:20<00:00,  3.50it/s]
+  SNR=21dB | enh: SI-SDR=25.43 PESQ=3.654 STOI=0.964 | enhWER=0.006
+  preloading 128 noise files ...
+[F4] Training CM-GAN on clean VB train + MS-SNSD noise at SNRs [1, 3, 5, 8, 13, 18, 21] (1 epoch(s), bs=4) ...
+epoch 1/1: 100%
+ 100/100 [00:22<00:00,  3.97it/s]
+    step 50  loss 0.0893
+    step 100  loss 0.0529
+[F1] CM-GAN inference: 100%
+ 40/40 [00:28<00:00,  2.47it/s]
+
+==== [F1] CM-GAN | SNR-trained | VB test ====
+SE (means):
+  SNR      noisy=8.799  enhanced=21.050
+  SI-SDR   noisy=8.793  enhanced=21.023
+  STOI     noisy=0.925  enhanced=0.955
+  PESQ     noisy=2.198  enhanced=3.478
+  ASR[clean   ] WER=0.006 CER=0.001 EM=0.950
+  ASR[noisy   ] WER=0.008 CER=0.002 EM=0.925
+  ASR[enhanced] WER=0.008 CER=0.002 EM=0.925
+[F3] CM-GAN SNR=1dB: 100%
+ 40/40 [00:20<00:00,  3.49it/s]
+  SNR= 1dB | enh: SI-SDR=13.25 PESQ=2.345 STOI=0.910 | enhWER=0.033
+[F3] CM-GAN SNR=3dB: 100%
+ 40/40 [00:20<00:00,  3.47it/s]
+  SNR= 3dB | enh: SI-SDR=14.60 PESQ=2.569 STOI=0.921 | enhWER=0.021
+[F3] CM-GAN SNR=5dB: 100%
+ 40/40 [00:20<00:00,  3.46it/s]
+  SNR= 5dB | enh: SI-SDR=15.25 PESQ=2.650 STOI=0.928 | enhWER=0.008
+[F3] CM-GAN SNR=8dB: 100%
+ 40/40 [00:20<00:00,  3.49it/s]
+  SNR= 8dB | enh: SI-SDR=17.94 PESQ=2.961 STOI=0.936 | enhWER=0.015
+[F3] CM-GAN SNR=13dB: 100%
+ 40/40 [00:20<00:00,  3.48it/s]
+  SNR=13dB | enh: SI-SDR=20.62 PESQ=3.305 STOI=0.951 | enhWER=0.006
+[F3] CM-GAN SNR=18dB: 100%
+ 40/40 [00:20<00:00,  3.49it/s]
+  SNR=18dB | enh: SI-SDR=23.99 PESQ=3.567 STOI=0.960 | enhWER=0.006
+[F3] CM-GAN SNR=21dB: 100%
+ 40/40 [00:20<00:00,  3.50it/s]
+  SNR=21dB | enh: SI-SDR=25.80 PESQ=3.779 STOI=0.964 | enhWER=0.006
+
+############### MP-SENet ###############
+[F1] MP-SENet inference: 100%
+ 40/40 [00:27<00:00,  2.48it/s]
+
+==== [F1] MP-SENet | pretrained | VB test ====
+SE (means):
+  SNR      noisy=8.799  enhanced=20.372
+  SI-SDR   noisy=8.793  enhanced=20.347
+  STOI     noisy=0.925  enhanced=0.958
+  PESQ     noisy=2.198  enhanced=3.696
+  ASR[clean   ] WER=0.006 CER=0.001 EM=0.950
+  ASR[noisy   ] WER=0.008 CER=0.002 EM=0.925
+  ASR[enhanced] WER=0.008 CER=0.002 EM=0.925
+[F3] MP-SENet SNR=1dB: 100%
+ 40/40 [00:19<00:00,  3.51it/s]
+  SNR= 1dB | enh: SI-SDR=9.37 PESQ=1.962 STOI=0.887 | enhWER=0.077
+[F3] MP-SENet SNR=3dB: 100%
+ 40/40 [00:19<00:00,  3.54it/s]
+  SNR= 3dB | enh: SI-SDR=11.35 PESQ=2.280 STOI=0.903 | enhWER=0.029
+[F3] MP-SENet SNR=5dB: 100%
+ 40/40 [00:19<00:00,  3.54it/s]
+  SNR= 5dB | enh: SI-SDR=13.04 PESQ=2.440 STOI=0.917 | enhWER=0.015
+[F3] MP-SENet SNR=8dB: 100%
+ 40/40 [00:19<00:00,  3.53it/s]
+  SNR= 8dB | enh: SI-SDR=15.56 PESQ=2.608 STOI=0.932 | enhWER=0.023
+[F3] MP-SENet SNR=13dB: 100%
+ 40/40 [00:19<00:00,  3.55it/s]
+  SNR=13dB | enh: SI-SDR=18.93 PESQ=3.043 STOI=0.945 | enhWER=0.006
+[F3] MP-SENet SNR=18dB: 100%
+ 40/40 [00:19<00:00,  3.56it/s]
+  SNR=18dB | enh: SI-SDR=21.95 PESQ=3.337 STOI=0.954 | enhWER=0.006
+[F3] MP-SENet SNR=21dB: 100%
+ 40/40 [00:19<00:00,  3.56it/s]
+  SNR=21dB | enh: SI-SDR=24.03 PESQ=3.614 STOI=0.962 | enhWER=0.006
+[F2] Fine-tuning MP-SENet on 400 VB-DEMAND train clips (1 epoch(s), bs=4) ...
+epoch 1/1: 100%
+ 100/100 [00:29<00:00,  2.92it/s]
+    step 50  loss 0.0854
+    step 100  loss 0.0738
+[F1] MP-SENet inference: 100%
+ 40/40 [00:47<00:00,  2.49it/s]
+
+==== [F1] MP-SENet | fine-tuned | VB test ====
+SE (means):
+  SNR      noisy=8.799  enhanced=20.373
+  SI-SDR   noisy=8.793  enhanced=20.335
+  STOI     noisy=0.925  enhanced=0.958
+  PESQ     noisy=2.198  enhanced=3.511
+  ASR[clean   ] WER=0.006 CER=0.001 EM=0.950
+  ASR[noisy   ] WER=0.008 CER=0.002 EM=0.925
+  ASR[enhanced] WER=0.010 CER=0.002 EM=0.925
+[F3] MP-SENet SNR=1dB: 100%
+ 40/40 [00:20<00:00,  3.39it/s]
+  SNR= 1dB | enh: SI-SDR=10.05 PESQ=1.875 STOI=0.885 | enhWER=0.069
+[F3] MP-SENet SNR=3dB: 100%
+ 40/40 [00:19<00:00,  3.30it/s]
+  SNR= 3dB | enh: SI-SDR=11.35 PESQ=2.070 STOI=0.896 | enhWER=0.033
+[F3] MP-SENet SNR=5dB: 100%
+ 40/40 [00:19<00:00,  3.55it/s]
+  SNR= 5dB | enh: SI-SDR=13.27 PESQ=2.230 STOI=0.915 | enhWER=0.021
+[F3] MP-SENet SNR=8dB: 100%
+ 40/40 [00:19<00:00,  3.58it/s]
+  SNR= 8dB | enh: SI-SDR=15.22 PESQ=2.443 STOI=0.919 | enhWER=0.021
+[F3] MP-SENet SNR=13dB: 100%
+ 40/40 [00:19<00:00,  3.56it/s]
+  SNR=13dB | enh: SI-SDR=19.03 PESQ=2.845 STOI=0.939 | enhWER=0.006
+[F3] MP-SENet SNR=18dB: 100%
+ 40/40 [00:19<00:00,  3.56it/s]
+  SNR=18dB | enh: SI-SDR=22.20 PESQ=3.131 STOI=0.950 | enhWER=0.006
+[F3] MP-SENet SNR=21dB: 100%
+ 40/40 [00:19<00:00,  3.56it/s]
+  SNR=21dB | enh: SI-SDR=24.52 PESQ=3.388 STOI=0.958 | enhWER=0.006
+  preloading 128 noise files ...
+[F4] Training MP-SENet on clean VB train + MS-SNSD noise at SNRs [1, 3, 5, 8, 13, 18, 21] (1 epoch(s), bs=4) ...
+epoch 1/1: 100%
+ 100/100 [00:29<00:00,  2.92it/s]
+    step 50  loss 0.1034
+    step 100  loss 0.0574
+[F1] MP-SENet inference: 100%
+ 40/40 [00:37<00:00,  2.49it/s]
+
+==== [F1] MP-SENet | SNR-trained | VB test ====
+SE (means):
+  SNR      noisy=8.799  enhanced=20.865
+  SI-SDR   noisy=8.793  enhanced=20.831
+  STOI     noisy=0.925  enhanced=0.955
+  PESQ     noisy=2.198  enhanced=3.620
+  ASR[clean   ] WER=0.006 CER=0.001 EM=0.950
+  ASR[noisy   ] WER=0.008 CER=0.002 EM=0.925
+  ASR[enhanced] WER=0.015 CER=0.004 EM=0.925
+[F3] MP-SENet SNR=1dB: 100%
+ 40/40 [00:20<00:00,  3.43it/s]
+  SNR= 1dB | enh: SI-SDR=13.17 PESQ=2.429 STOI=0.915 | enhWER=0.081
+[F3] MP-SENet SNR=3dB: 100%
+ 40/40 [00:19<00:00,  3.53it/s]
+  SNR= 3dB | enh: SI-SDR=15.06 PESQ=2.698 STOI=0.926 | enhWER=0.019
+[F3] MP-SENet SNR=5dB: 100%
+ 40/40 [00:19<00:00,  3.54it/s]
+  SNR= 5dB | enh: SI-SDR=15.66 PESQ=2.814 STOI=0.931 | enhWER=0.021
+[F3] MP-SENet SNR=8dB: 100%
+ 40/40 [00:19<00:00,  3.55it/s]
+  SNR= 8dB | enh: SI-SDR=17.53 PESQ=3.042 STOI=0.941 | enhWER=0.008
+[F3] MP-SENet SNR=13dB: 100%
+ 40/40 [00:19<00:00,  3.56it/s]
+  SNR=13dB | enh: SI-SDR=20.51 PESQ=3.409 STOI=0.953 | enhWER=0.013
+[F3] MP-SENet SNR=18dB: 100%
+ 40/40 [00:19<00:00,  3.56it/s]
+  SNR=18dB | enh: SI-SDR=23.11 PESQ=3.663 STOI=0.959 | enhWER=0.006
+[F3] MP-SENet SNR=21dB: 100%
+ 40/40 [00:19<00:00,  3.56it/s]
+  SNR=21dB | enh: SI-SDR=25.46 PESQ=3.838 STOI=0.966 | enhWER=0.006
+
+############### Fast-FullSubNet ###############
+  using config: FullSubNet/recipes/dns_interspeech_2020/fast_fullsubnet/train_shrinkSize2.toml
+[F1] Fast-FullSubNet inference: 100%
+ 40/40 [00:26<00:00,  2.52it/s]
+
+==== [F1] Fast-FullSubNet | pretrained | VB test ====
+SE (means):
+  SNR      noisy=8.799  enhanced=18.770
+  SI-SDR   noisy=8.793  enhanced=18.720
+  STOI     noisy=0.925  enhanced=0.940
+  PESQ     noisy=2.198  enhanced=2.925
+  ASR[clean   ] WER=0.006 CER=0.001 EM=0.950
+  ASR[noisy   ] WER=0.008 CER=0.002 EM=0.925
+  ASR[enhanced] WER=0.010 CER=0.003 EM=0.900
+[F3] Fast-FullSubNet SNR=1dB: 100%
+ 40/40 [00:19<00:00,  3.36it/s]
+  SNR= 1dB | enh: SI-SDR=7.35 PESQ=1.589 STOI=0.830 | enhWER=0.088
+[F3] Fast-FullSubNet SNR=3dB: 100%
+ 40/40 [00:19<00:00,  3.35it/s]
+  SNR= 3dB | enh: SI-SDR=9.22 PESQ=1.751 STOI=0.866 | enhWER=0.065
+[F3] Fast-FullSubNet SNR=5dB: 100%
+ 40/40 [00:18<00:00,  3.59it/s]
+  SNR= 5dB | enh: SI-SDR=10.86 PESQ=1.907 STOI=0.881 | enhWER=0.021
+[F3] Fast-FullSubNet SNR=8dB: 100%
+ 40/40 [00:18<00:00,  3.61it/s]
+  SNR= 8dB | enh: SI-SDR=13.40 PESQ=2.125 STOI=0.905 | enhWER=0.008
+[F3] Fast-FullSubNet SNR=13dB: 100%
+ 40/40 [00:18<00:00,  3.62it/s]
+  SNR=13dB | enh: SI-SDR=17.18 PESQ=2.560 STOI=0.933 | enhWER=0.010
+[F3] Fast-FullSubNet SNR=18dB: 100%
+ 40/40 [00:18<00:00,  3.62it/s]
+  SNR=18dB | enh: SI-SDR=21.23 PESQ=2.952 STOI=0.947 | enhWER=0.006
+[F3] Fast-FullSubNet SNR=21dB: 100%
+ 40/40 [00:18<00:00,  3.63it/s]
+  SNR=21dB | enh: SI-SDR=22.92 PESQ=3.084 STOI=0.952 | enhWER=0.006
+[F2] Fine-tuning Fast-FullSubNet on 400 VB-DEMAND train clips (1 epoch(s), bs=4) ...
+epoch 1/1: 100%
+ 100/100 [00:02<00:00, 49.89it/s]
+    step 50  loss 0.0908
+    step 100  loss 0.0942
+[F1] Fast-FullSubNet inference: 100%
+ 40/40 [00:36<00:00,  2.52it/s]
+
+==== [F1] Fast-FullSubNet | fine-tuned | VB test ====
+SE (means):
+  SNR      noisy=8.799  enhanced=18.842
+  SI-SDR   noisy=8.793  enhanced=18.757
+  STOI     noisy=0.925  enhanced=0.941
+  PESQ     noisy=2.198  enhanced=2.931
+  ASR[clean   ] WER=0.006 CER=0.001 EM=0.950
+  ASR[noisy   ] WER=0.008 CER=0.002 EM=0.925
+  ASR[enhanced] WER=0.010 CER=0.003 EM=0.900
+[F3] Fast-FullSubNet SNR=1dB: 100%
+ 40/40 [00:19<00:00,  3.31it/s]
+  SNR= 1dB | enh: SI-SDR=7.99 PESQ=1.702 STOI=0.848 | enhWER=0.094
+[F3] Fast-FullSubNet SNR=3dB: 100%
+ 40/40 [00:19<00:00,  3.58it/s]
+  SNR= 3dB | enh: SI-SDR=9.31 PESQ=1.795 STOI=0.871 | enhWER=0.029
+[F3] Fast-FullSubNet SNR=5dB: 100%
+ 40/40 [00:19<00:00,  3.61it/s]
+  SNR= 5dB | enh: SI-SDR=11.35 PESQ=1.967 STOI=0.890 | enhWER=0.023
+[F3] Fast-FullSubNet SNR=8dB: 100%
+ 40/40 [00:18<00:00,  3.66it/s]
+  SNR= 8dB | enh: SI-SDR=13.67 PESQ=2.233 STOI=0.913 | enhWER=0.013
+[F3] Fast-FullSubNet SNR=13dB: 100%
+ 40/40 [00:18<00:00,  3.62it/s]
+  SNR=13dB | enh: SI-SDR=17.71 PESQ=2.549 STOI=0.932 | enhWER=0.010
+[F3] Fast-FullSubNet SNR=18dB: 100%
+ 40/40 [00:18<00:00,  3.63it/s]
+  SNR=18dB | enh: SI-SDR=21.56 PESQ=2.950 STOI=0.945 | enhWER=0.006
+[F3] Fast-FullSubNet SNR=21dB: 100%
+ 40/40 [00:18<00:00,  3.64it/s]
+  SNR=21dB | enh: SI-SDR=23.43 PESQ=3.079 STOI=0.953 | enhWER=0.006
+  using config: FullSubNet/recipes/dns_interspeech_2020/fast_fullsubnet/train_shrinkSize2.toml
+  preloading 128 noise files ...
+[F4] Training Fast-FullSubNet on clean VB train + MS-SNSD noise at SNRs [1, 3, 5, 8, 13, 18, 21] (1 epoch(s), bs=4) ...
+epoch 1/1: 100%
+ 100/100 [00:02<00:00, 49.85it/s]
+    step 50  loss 0.0414
+    step 100  loss 0.0690
+[F1] Fast-FullSubNet inference: 100%
+ 40/40 [00:36<00:00,  2.53it/s]
+
+==== [F1] Fast-FullSubNet | SNR-trained | VB test ====
+SE (means):
+  SNR      noisy=8.799  enhanced=17.765
+  SI-SDR   noisy=8.793  enhanced=17.669
+  STOI     noisy=0.925  enhanced=0.941
+  PESQ     noisy=2.198  enhanced=2.945
+  ASR[clean   ] WER=0.006 CER=0.001 EM=0.950
+  ASR[noisy   ] WER=0.008 CER=0.002 EM=0.925
+  ASR[enhanced] WER=0.010 CER=0.003 EM=0.900
+[F3] Fast-FullSubNet SNR=1dB: 100%
+ 40/40 [00:19<00:00,  3.22it/s]
+  SNR= 1dB | enh: SI-SDR=8.15 PESQ=1.684 STOI=0.847 | enhWER=0.090
+[F3] Fast-FullSubNet SNR=3dB: 100%
+ 40/40 [00:19<00:00,  3.58it/s]
+  SNR= 3dB | enh: SI-SDR=9.63 PESQ=1.823 STOI=0.870 | enhWER=0.027
+[F3] Fast-FullSubNet SNR=5dB: 100%
+ 40/40 [00:18<00:00,  3.67it/s]
+  SNR= 5dB | enh: SI-SDR=11.45 PESQ=1.980 STOI=0.889 | enhWER=0.019
+[F3] Fast-FullSubNet SNR=8dB: 100%
+ 40/40 [00:18<00:00,  3.59it/s]
+  SNR= 8dB | enh: SI-SDR=13.72 PESQ=2.197 STOI=0.905 | enhWER=0.010
+[F3] Fast-FullSubNet SNR=13dB: 100%
+ 40/40 [00:18<00:00,  3.64it/s]
+  SNR=13dB | enh: SI-SDR=17.26 PESQ=2.580 STOI=0.930 | enhWER=0.006
+[F3] Fast-FullSubNet SNR=18dB: 100%
+ 40/40 [00:18<00:00,  3.64it/s]
+  SNR=18dB | enh: SI-SDR=21.53 PESQ=3.005 STOI=0.949 | enhWER=0.006
+[F3] Fast-FullSubNet SNR=21dB: 100%
+ 40/40 [00:18<00:00,  3.65it/s]
+  SNR=21dB | enh: SI-SDR=23.35 PESQ=3.138 STOI=0.953 | enhWER=0.006
+
+All pipelines finished. Results are in `all_results`.
+
+
+*************WHISPER-TRAINABLE***************
+
+############### Whisper-FT combo 1 | CM-GAN ###############
+[F5] Fine-tuning Whisper on CM-GAN-enhanced VB-DEMAND train audio ...
+[build] CM-GAN enhance+feats (vb_pairs): 100%
+ 150/150 [00:08<00:00, 20.89it/s]
+  built 150 examples (skipped 0 without transcript)
+Loading weights: 100%
+ 1259/1259 [00:00<00:00, 16582.81it/s]
+trainable params: 15,728,640 || all params: 1,559,219,200 || trainable%: 1.0088
+[F5/6 Whisper] epoch 1/1: 100%
+ 150/150 [00:31<00:00,  5.08it/s]
+    step 25  loss 1.2543
+    step 50  loss 1.2953
+    step 75  loss 1.1908
+    step 100  loss 0.9688
+    step 125  loss 1.4664
+    step 150  loss 0.8968
+[F1] CM-GAN inference: 100%
+ 30/30 [00:27<00:00,  1.82it/s]
+
+==== [F1] CM-GAN | enh=pretrained | Whisper-FT(combo1) | VB test ====
+SE (means):
+  SNR      noisy=9.288  enhanced=21.310
+  SI-SDR   noisy=9.281  enhanced=21.318
+  STOI     noisy=0.932  enhanced=0.962
+  PESQ     noisy=2.205  enhanced=3.543
+  ASR[clean   ] WER=0.007 CER=0.001 EM=0.933
+  ASR[noisy   ] WER=0.010 CER=0.003 EM=0.900
+  ASR[enhanced] WER=0.010 CER=0.003 EM=0.900
+
+[F3] CM-GAN SNR=1dB: 100%
+ 30/30 [00:20<00:00,  2.61it/s]
+  SNR= 1dB | enh: SI-SDR=11.08 PESQ=2.094 STOI=0.901 | enhWER=0.044
+[F3] CM-GAN SNR=3dB: 100%
+ 30/30 [00:20<00:00,  2.62it/s]
+  SNR= 3dB | enh: SI-SDR=13.32 PESQ=2.263 STOI=0.910 | enhWER=0.024
+[F3] CM-GAN SNR=5dB: 100%
+ 30/30 [00:20<00:00,  2.62it/s]
+  SNR= 5dB | enh: SI-SDR=15.11 PESQ=2.527 STOI=0.929 | enhWER=0.012
+[F3] CM-GAN SNR=8dB: 100%
+ 30/30 [00:20<00:00,  2.62it/s]
+  SNR= 8dB | enh: SI-SDR=16.51 PESQ=2.674 STOI=0.937 | enhWER=0.015
+[F3] CM-GAN SNR=13dB: 100%
+ 30/30 [00:20<00:00,  2.58it/s]
+  SNR=13dB | enh: SI-SDR=19.88 PESQ=3.141 STOI=0.949 | enhWER=0.007
+[F3] CM-GAN SNR=18dB: 100%
+ 30/30 [00:20<00:00,  2.51it/s]
+  SNR=18dB | enh: SI-SDR=22.94 PESQ=3.458 STOI=0.961 | enhWER=0.007
+[F3] CM-GAN SNR=21dB: 100%
+ 30/30 [00:20<00:00,  2.58it/s]
+  SNR=21dB | enh: SI-SDR=25.04 PESQ=3.684 STOI=0.969 | enhWER=0.010
+
+
+############### Whisper-FT combo 2 | CM-GAN ###############
+[F2] Fine-tuning CM-GAN on 300 VB-DEMAND train clips (1 epoch(s), bs=4) ...
+epoch 1/1: 100%
+ 75/75 [00:16<00:00,  4.48it/s]
+    step 50  loss 0.0644
+[F5] Fine-tuning Whisper on CM-GAN-enhanced VB-DEMAND train audio ...
+[build] CM-GAN enhance+feats (vb_pairs): 100%
+ 150/150 [00:09<00:00, 18.67it/s]
+  built 150 examples (skipped 0 without transcript)
+Loading weights: 100%
+ 1259/1259 [00:00<00:00, 16241.54it/s]
+trainable params: 15,728,640 || all params: 1,559,219,200 || trainable%: 1.0088
+[F5/6 Whisper] epoch 1/1: 100%
+ 150/150 [00:42<00:00,  3.97it/s]
+    step 25  loss 0.8994
+    step 50  loss 0.9737
+    step 75  loss 0.8202
+    step 100  loss 1.1762
+    step 125  loss 1.5923
+    step 150  loss 1.2893
+[F1] CM-GAN inference: 100%
+ 30/30 [00:28<00:00,  1.80it/s]
+
+==== [F1] CM-GAN | enh=fine-tuned(F2) | Whisper-FT(combo2) | VB test ====
+SE (means):
+  SNR      noisy=9.288  enhanced=20.710
+  SI-SDR   noisy=9.281  enhanced=20.669
+  STOI     noisy=0.932  enhanced=0.962
+  PESQ     noisy=2.205  enhanced=3.478
+  ASR[clean   ] WER=0.007 CER=0.001 EM=0.933
+  ASR[noisy   ] WER=0.010 CER=0.003 EM=0.900
+  ASR[enhanced] WER=0.010 CER=0.003 EM=0.900
+
+[F3] CM-GAN SNR=1dB: 100%
+ 30/30 [00:20<00:00,  2.60it/s]
+  SNR= 1dB | enh: SI-SDR=11.44 PESQ=2.171 STOI=0.904 | enhWER=0.027
+[F3] CM-GAN SNR=3dB: 100%
+ 30/30 [00:20<00:00,  2.60it/s]
+  SNR= 3dB | enh: SI-SDR=13.45 PESQ=2.303 STOI=0.913 | enhWER=0.024
+[F3] CM-GAN SNR=5dB: 100%
+ 30/30 [00:20<00:00,  2.57it/s]
+  SNR= 5dB | enh: SI-SDR=15.31 PESQ=2.580 STOI=0.931 | enhWER=0.010
+[F3] CM-GAN SNR=8dB: 100%
+ 30/30 [00:20<00:00,  2.59it/s]
+  SNR= 8dB | enh: SI-SDR=16.64 PESQ=2.692 STOI=0.938 | enhWER=0.017
+[F3] CM-GAN SNR=13dB: 100%
+ 30/30 [00:20<00:00,  2.57it/s]
+  SNR=13dB | enh: SI-SDR=19.97 PESQ=3.132 STOI=0.947 | enhWER=0.007
+[F3] CM-GAN SNR=18dB: 100%
+ 30/30 [00:20<00:00,  2.52it/s]
+  SNR=18dB | enh: SI-SDR=23.20 PESQ=3.496 STOI=0.963 | enhWER=0.007
+[F3] CM-GAN SNR=21dB: 100%
+ 30/30 [00:20<00:00,  2.58it/s]
+  SNR=21dB | enh: SI-SDR=25.15 PESQ=3.688 STOI=0.968 | enhWER=0.010
+
+
+
+############### Whisper-FT combo 3 | CM-GAN ###############
+  preloading 128 noise files ...
+[F4] Training CM-GAN on clean VB train + MS-SNSD noise at SNRs [1, 3, 5, 8, 13, 18, 21] (1 epoch(s), bs=4) ...
+epoch 1/1: 100%
+ 75/75 [00:17<00:00,  4.48it/s]
+    step 50  loss 0.0418
+[F6] Fine-tuning Whisper on CM-GAN-enhanced clean-VB + MS-SNSD mixes @ SNRs [1, 3, 5, 8, 13, 18, 21] ...
+[build] CM-GAN enhance+feats (snr_mix): 100%
+ 150/150 [00:08<00:00, 18.45it/s]
+  built 150 examples (skipped 0 without transcript)
+Loading weights: 100%
+ 1259/1259 [00:00<00:00, 13745.48it/s]
+trainable params: 15,728,640 || all params: 1,559,219,200 || trainable%: 1.0088
+[F5/6 Whisper] epoch 1/1: 100%
+ 150/150 [00:41<00:00,  5.04it/s]
+    step 25  loss 1.1359
+    step 50  loss 1.3647
+    step 75  loss 1.2271
+    step 100  loss 0.7410
+    step 125  loss 1.2391
+    step 150  loss 0.9919
+[F1] CM-GAN inference: 100%
+ 30/30 [00:28<00:00,  1.80it/s]
+
+==== [F1] CM-GAN | enh=SNR-trained(F4) | Whisper-FT(combo3) | VB test ====
+SE (means):
+  SNR      noisy=9.288  enhanced=21.141
+  SI-SDR   noisy=9.281  enhanced=21.110
+  STOI     noisy=0.932  enhanced=0.962
+  PESQ     noisy=2.205  enhanced=3.419
+  ASR[clean   ] WER=0.007 CER=0.001 EM=0.933
+  ASR[noisy   ] WER=0.010 CER=0.003 EM=0.900
+  ASR[enhanced] WER=0.012 CER=0.003 EM=0.900
+
+[F3] CM-GAN SNR=1dB: 100%
+ 30/30 [00:20<00:00,  2.60it/s]
+  SNR= 1dB | enh: SI-SDR=13.18 PESQ=2.267 STOI=0.910 | enhWER=0.027
+[F3] CM-GAN SNR=3dB: 100%
+ 30/30 [00:20<00:00,  2.55it/s]
+  SNR= 3dB | enh: SI-SDR=14.11 PESQ=2.469 STOI=0.920 | enhWER=0.027
+[F3] CM-GAN SNR=5dB: 100%
+ 30/30 [00:20<00:00,  2.61it/s]
+  SNR= 5dB | enh: SI-SDR=15.15 PESQ=2.601 STOI=0.930 | enhWER=0.019
+[F3] CM-GAN SNR=8dB: 100%
+ 30/30 [00:20<00:00,  2.57it/s]
+  SNR= 8dB | enh: SI-SDR=17.14 PESQ=2.860 STOI=0.940 | enhWER=0.017
+[F3] CM-GAN SNR=13dB: 100%
+ 30/30 [00:20<00:00,  2.58it/s]
+  SNR=13dB | enh: SI-SDR=20.34 PESQ=3.184 STOI=0.953 | enhWER=0.010
+[F3] CM-GAN SNR=18dB: 100%
+ 30/30 [00:20<00:00,  2.57it/s]
+  SNR=18dB | enh: SI-SDR=23.36 PESQ=3.542 STOI=0.965 | enhWER=0.015
+[F3] CM-GAN SNR=21dB: 100%
+ 30/30 [00:20<00:00,  2.51it/s]
+  SNR=21dB | enh: SI-SDR=25.72 PESQ=3.717 STOI=0.971 | enhWER=0.007
+
+
+
+############### Whisper-FT combo 1 | MP-SENet ###############
+[F5] Fine-tuning Whisper on MP-SENet-enhanced VB-DEMAND train audio ...
+[build] MP-SENet enhance+feats (vb_pairs): 100%
+ 150/150 [00:05<00:00, 28.66it/s]
+  built 150 examples (skipped 0 without transcript)
+Loading weights: 100%
+ 1259/1259 [00:00<00:00, 14784.14it/s]
+trainable params: 15,728,640 || all params: 1,559,219,200 || trainable%: 1.0088
+[F5/6 Whisper] epoch 1/1: 100%
+ 150/150 [00:31<00:00,  5.15it/s]
+    step 25  loss 0.7151
+    step 50  loss 0.6739
+    step 75  loss 0.9995
+    step 100  loss 0.7353
+    step 125  loss 0.5580
+    step 150  loss 1.4545
+[F1] MP-SENet inference: 100%
+ 30/30 [00:26<00:00,  1.92it/s]
+
+==== [F1] MP-SENet | enh=pretrained | Whisper-FT(combo1) | VB test ====
+SE (means):
+  SNR      noisy=9.288  enhanced=20.500
+  SI-SDR   noisy=9.281  enhanced=20.468
+  STOI     noisy=0.932  enhanced=0.964
+  PESQ     noisy=2.205  enhanced=3.675
+  ASR[clean   ] WER=0.007 CER=0.001 EM=0.933
+  ASR[noisy   ] WER=0.010 CER=0.003 EM=0.900
+  ASR[enhanced] WER=0.010 CER=0.002 EM=0.900
+[F3] MP-SENet SNR=1dB: 100%
+ 30/30 [00:19<00:00,  2.77it/s]
+  SNR= 1dB | enh: SI-SDR=9.74 PESQ=2.020 STOI=0.890 | enhWER=0.044
+[F3] MP-SENet SNR=3dB: 100%
+ 30/30 [00:19<00:00,  2.77it/s]
+  SNR= 3dB | enh: SI-SDR=10.83 PESQ=2.162 STOI=0.897 | enhWER=0.046
+[F3] MP-SENet SNR=5dB: 100%
+ 30/30 [00:18<00:00,  2.79it/s]
+  SNR= 5dB | enh: SI-SDR=13.34 PESQ=2.443 STOI=0.918 | enhWER=0.022
+[F3] MP-SENet SNR=8dB: 100%
+ 30/30 [00:18<00:00,  2.80it/s]
+  SNR= 8dB | enh: SI-SDR=15.25 PESQ=2.600 STOI=0.934 | enhWER=0.010
+[F3] MP-SENet SNR=13dB: 100%
+ 30/30 [00:18<00:00,  2.80it/s]
+  SNR=13dB | enh: SI-SDR=18.72 PESQ=3.044 STOI=0.947 | enhWER=0.007
+[F3] MP-SENet SNR=18dB: 100%
+ 30/30 [00:18<00:00,  2.68it/s]
+  SNR=18dB | enh: SI-SDR=21.77 PESQ=3.348 STOI=0.959 | enhWER=0.010
+[F3] MP-SENet SNR=21dB: 100%
+ 30/30 [00:18<00:00,  2.81it/s]
+  SNR=21dB | enh: SI-SDR=23.85 PESQ=3.555 STOI=0.967 | enhWER=0.007
+
+############### Whisper-FT combo 2 | MP-SENet ###############
+[F2] Fine-tuning MP-SENet on 300 VB-DEMAND train clips (1 epoch(s), bs=4) ...
+epoch 1/1: 100%
+ 75/75 [00:21<00:00,  3.45it/s]
+    step 50  loss 0.0720
+[F5] Fine-tuning Whisper on MP-SENet-enhanced VB-DEMAND train audio ...
+[build] MP-SENet enhance+feats (vb_pairs): 100%
+ 150/150 [00:07<00:00, 23.21it/s]
+  built 150 examples (skipped 0 without transcript)
+Loading weights: 100%
+ 1259/1259 [00:00<00:00, 14799.68it/s]
+trainable params: 15,728,640 || all params: 1,559,219,200 || trainable%: 1.0088
+[F5/6 Whisper] epoch 1/1: 100%
+ 150/150 [00:39<00:00,  5.45it/s]
+    step 25  loss 0.7628
+    step 50  loss 1.2393
+    step 75  loss 1.2194
+    step 100  loss 1.0975
+    step 125  loss 1.9778
+    step 150  loss 0.7369
+[F1] MP-SENet inference: 100%
+ 30/30 [00:26<00:00,  1.93it/s]
+
+==== [F1] MP-SENet | enh=fine-tuned(F2) | Whisper-FT(combo2) | VB test ====
+SE (means):
+  SNR      noisy=9.288  enhanced=20.656
+  SI-SDR   noisy=9.281  enhanced=20.620
+  STOI     noisy=0.932  enhanced=0.964
+  PESQ     noisy=2.205  enhanced=3.504
+  ASR[clean   ] WER=0.007 CER=0.001 EM=0.933
+  ASR[noisy   ] WER=0.010 CER=0.003 EM=0.900
+  ASR[enhanced] WER=0.010 CER=0.002 EM=0.900
+[F3] MP-SENet SNR=1dB: 100%
+ 30/30 [00:18<00:00,  2.77it/s]
+  SNR= 1dB | enh: SI-SDR=10.14 PESQ=1.921 STOI=0.887 | enhWER=0.027
+[F3] MP-SENet SNR=3dB: 100%
+ 30/30 [00:18<00:00,  2.80it/s]
+  SNR= 3dB | enh: SI-SDR=11.18 PESQ=2.070 STOI=0.898 | enhWER=0.024
+[F3] MP-SENet SNR=5dB: 100%
+ 30/30 [00:18<00:00,  2.80it/s]
+  SNR= 5dB | enh: SI-SDR=13.59 PESQ=2.330 STOI=0.915 | enhWER=0.015
+[F3] MP-SENet SNR=8dB: 100%
+ 30/30 [00:18<00:00,  2.82it/s]
+  SNR= 8dB | enh: SI-SDR=15.21 PESQ=2.468 STOI=0.930 | enhWER=0.012
+[F3] MP-SENet SNR=13dB: 100%
+ 30/30 [00:18<00:00,  2.83it/s]
+  SNR=13dB | enh: SI-SDR=18.70 PESQ=2.874 STOI=0.945 | enhWER=0.007
+[F3] MP-SENet SNR=18dB: 100%
+ 30/30 [00:18<00:00,  2.70it/s]
+  SNR=18dB | enh: SI-SDR=21.90 PESQ=3.208 STOI=0.958 | enhWER=0.007
+[F3] MP-SENet SNR=21dB: 100%
+ 30/30 [00:18<00:00,  2.81it/s]
+  SNR=21dB | enh: SI-SDR=24.11 PESQ=3.413 STOI=0.967 | enhWER=0.015
+
+############### Whisper-FT combo 3 | MP-SENet ###############
+  preloading 128 noise files ...
+[F4] Training MP-SENet on clean VB train + MS-SNSD noise at SNRs [1, 3, 5, 8, 13, 18, 21] (1 epoch(s), bs=4) ...
+epoch 1/1: 100%
+ 75/75 [00:21<00:00,  3.45it/s]
+    step 50  loss 0.0647
+[F6] Fine-tuning Whisper on MP-SENet-enhanced clean-VB + MS-SNSD mixes @ SNRs [1, 3, 5, 8, 13, 18, 21] ...
+[build] MP-SENet enhance+feats (snr_mix): 100%
+ 150/150 [00:06<00:00, 24.00it/s]
+  built 150 examples (skipped 0 without transcript)
+Loading weights: 100%
+ 1259/1259 [00:00<00:00, 14297.01it/s]
+trainable params: 15,728,640 || all params: 1,559,219,200 || trainable%: 1.0088
+[F5/6 Whisper] epoch 1/1: 100%
+ 150/150 [00:39<00:00,  4.95it/s]
+    step 25  loss 1.1957
+    step 50  loss 0.5371
+    step 75  loss 0.8274
+    step 100  loss 1.0568
+    step 125  loss 1.3903
+    step 150  loss 1.3006
+[F1] MP-SENet inference: 100%
+ 30/30 [00:26<00:00,  1.94it/s]
+
+==== [F1] MP-SENet | enh=SNR-trained(F4) | Whisper-FT(combo3) | VB test ====
+SE (means):
+  SNR      noisy=9.288  enhanced=20.817
+  SI-SDR   noisy=9.281  enhanced=20.786
+  STOI     noisy=0.932  enhanced=0.962
+  PESQ     noisy=2.205  enhanced=3.640
+  ASR[clean   ] WER=0.007 CER=0.001 EM=0.933
+  ASR[noisy   ] WER=0.010 CER=0.003 EM=0.900
+  ASR[enhanced] WER=0.010 CER=0.002 EM=0.900
+[F3] MP-SENet SNR=1dB: 100%
+ 30/30 [00:18<00:00,  2.81it/s]
+  SNR= 1dB | enh: SI-SDR=13.03 PESQ=2.416 STOI=0.919 | enhWER=0.019
+[F3] MP-SENet SNR=3dB: 100%
+ 30/30 [00:18<00:00,  2.75it/s]
+  SNR= 3dB | enh: SI-SDR=14.37 PESQ=2.620 STOI=0.929 | enhWER=0.022
+[F3] MP-SENet SNR=5dB: 100%
+ 30/30 [00:18<00:00,  2.79it/s]
+  SNR= 5dB | enh: SI-SDR=15.32 PESQ=2.752 STOI=0.939 | enhWER=0.036
+[F3] MP-SENet SNR=8dB: 100%
+ 30/30 [00:18<00:00,  2.74it/s]
+  SNR= 8dB | enh: SI-SDR=17.25 PESQ=2.976 STOI=0.947 | enhWER=0.017
+[F3] MP-SENet SNR=13dB: 100%
+ 30/30 [00:18<00:00,  2.76it/s]
+  SNR=13dB | enh: SI-SDR=20.26 PESQ=3.293 STOI=0.957 | enhWER=0.017
+[F3] MP-SENet SNR=18dB: 100%
+ 30/30 [00:18<00:00,  2.75it/s]
+  SNR=18dB | enh: SI-SDR=23.21 PESQ=3.712 STOI=0.966 | enhWER=0.007
+[F3] MP-SENet SNR=21dB: 100%
+ 30/30 [00:18<00:00,  2.69it/s]
+  SNR=21dB | enh: SI-SDR=25.20 PESQ=3.806 STOI=0.973 | enhWER=0.007
+
+############### Whisper-FT combo 1 | Fast-FullSubNet ###############
+  using config: FullSubNet/recipes/dns_interspeech_2020/fast_fullsubnet/train_shrinkSize2.toml
+fast_fullsubnet_best_model_118epochs.tar: 100%
+ 82.2M/82.2M [00:04<00:00, 821MB/s]
+[F5] Fine-tuning Whisper on Fast-FullSubNet-enhanced VB-DEMAND train audio ...
+[build] Fast-FullSubNet enhance+feats (vb_pairs): 100%
+ 150/150 [00:03<00:00, 46.94it/s]
+  built 150 examples (skipped 0 without transcript)
+Loading weights: 100%
+ 1259/1259 [00:00<00:00, 14439.78it/s]
+trainable params: 15,728,640 || all params: 1,559,219,200 || trainable%: 1.0088
+[F5/6 Whisper] epoch 1/1: 100%
+ 150/150 [00:29<00:00,  5.55it/s]
+    step 25  loss 1.3783
+    step 50  loss 1.1942
+    step 75  loss 1.1517
+    step 100  loss 0.8374
+    step 125  loss 1.2390
+    step 150  loss 1.4788
+[F1] Fast-FullSubNet inference: 100%
+ 30/30 [00:25<00:00,  1.99it/s]
+
+==== [F1] Fast-FullSubNet | enh=pretrained | Whisper-FT(combo1) | VB test ====
+SE (means):
+  SNR      noisy=9.288  enhanced=18.891
+  SI-SDR   noisy=9.281  enhanced=18.846
+  STOI     noisy=0.932  enhanced=0.947
+  PESQ     noisy=2.205  enhanced=2.945
+  ASR[clean   ] WER=0.007 CER=0.001 EM=0.933
+  ASR[noisy   ] WER=0.010 CER=0.003 EM=0.900
+  ASR[enhanced] WER=0.010 CER=0.003 EM=0.900
+[F3] Fast-FullSubNet SNR=1dB: 100%
+ 30/30 [00:18<00:00,  2.78it/s]
+  SNR= 1dB | enh: SI-SDR=8.31 PESQ=1.708 STOI=0.859 | enhWER=0.080
+[F3] Fast-FullSubNet SNR=3dB: 100%
+ 30/30 [00:18<00:00,  2.83it/s]
+  SNR= 3dB | enh: SI-SDR=9.96 PESQ=1.801 STOI=0.872 | enhWER=0.049
+[F3] Fast-FullSubNet SNR=5dB: 100%
+ 30/30 [00:17<00:00,  2.87it/s]
+  SNR= 5dB | enh: SI-SDR=11.90 PESQ=2.033 STOI=0.897 | enhWER=0.017
+[F3] Fast-FullSubNet SNR=8dB: 100%
+ 30/30 [00:17<00:00,  2.87it/s]
+  SNR= 8dB | enh: SI-SDR=13.39 PESQ=2.192 STOI=0.913 | enhWER=0.015
+[F3] Fast-FullSubNet SNR=13dB: 100%
+ 30/30 [00:17<00:00,  2.82it/s]
+  SNR=13dB | enh: SI-SDR=17.73 PESQ=2.671 STOI=0.939 | enhWER=0.010
+[F3] Fast-FullSubNet SNR=18dB: 100%
+ 30/30 [00:17<00:00,  2.75it/s]
+  SNR=18dB | enh: SI-SDR=21.19 PESQ=3.017 STOI=0.954 | enhWER=0.010
+[F3] Fast-FullSubNet SNR=21dB: 100%
+ 30/30 [00:17<00:00,  2.88it/s]
+  SNR=21dB | enh: SI-SDR=23.15 PESQ=3.207 STOI=0.961 | enhWER=0.007
+
+############### Whisper-FT combo 2 | Fast-FullSubNet ###############
+  using config: FullSubNet/recipes/dns_interspeech_2020/fast_fullsubnet/train_shrinkSize2.toml
+[F2] Fine-tuning Fast-FullSubNet on 300 VB-DEMAND train clips (1 epoch(s), bs=4) ...
+epoch 1/1: 100%
+ 75/75 [00:01<00:00, 50.92it/s]
+    step 50  loss 0.1066
+[F5] Fine-tuning Whisper on Fast-FullSubNet-enhanced VB-DEMAND train audio ...
+[build] Fast-FullSubNet enhance+feats (vb_pairs): 100%
+ 150/150 [00:05<00:00, 33.48it/s]
+  built 150 examples (skipped 0 without transcript)
+Loading weights: 100%
+ 1259/1259 [00:00<00:00, 21916.23it/s]
+trainable params: 15,728,640 || all params: 1,559,219,200 || trainable%: 1.0088
+[F5/6 Whisper] epoch 1/1: 100%
+ 150/150 [00:29<00:00,  5.13it/s]
+    step 25  loss 1.3130
+    step 50  loss 0.7710
+    step 75  loss 1.1788
+    step 100  loss 1.4306
+    step 125  loss 0.7665
+    step 150  loss 1.3195
+[F1] Fast-FullSubNet inference: 100%
+ 30/30 [00:25<00:00,  1.97it/s]
+
+==== [F1] Fast-FullSubNet | enh=fine-tuned(F2) | Whisper-FT(combo2) | VB test ====
+SE (means):
+  SNR      noisy=9.288  enhanced=19.001
+  SI-SDR   noisy=9.281  enhanced=18.918
+  STOI     noisy=0.932  enhanced=0.947
+  PESQ     noisy=2.205  enhanced=2.924
+  ASR[clean   ] WER=0.007 CER=0.001 EM=0.933
+  ASR[noisy   ] WER=0.010 CER=0.003 EM=0.900
+  ASR[enhanced] WER=0.010 CER=0.003 EM=0.900
+[F3] Fast-FullSubNet SNR=1dB: 100%
+ 30/30 [00:18<00:00,  2.83it/s]
+  SNR= 1dB | enh: SI-SDR=8.55 PESQ=1.726 STOI=0.860 | enhWER=0.105
+[F3] Fast-FullSubNet SNR=3dB: 100%
+ 30/30 [00:18<00:00,  2.77it/s]
+  SNR= 3dB | enh: SI-SDR=10.20 PESQ=1.829 STOI=0.875 | enhWER=0.036
+[F3] Fast-FullSubNet SNR=5dB: 100%
+ 30/30 [00:18<00:00,  2.85it/s]
+  SNR= 5dB | enh: SI-SDR=12.04 PESQ=2.039 STOI=0.900 | enhWER=0.012
+[F3] Fast-FullSubNet SNR=8dB: 100%
+ 30/30 [00:17<00:00,  2.87it/s]
+  SNR= 8dB | enh: SI-SDR=13.61 PESQ=2.227 STOI=0.916 | enhWER=0.015
+[F3] Fast-FullSubNet SNR=13dB: 100%
+ 30/30 [00:17<00:00,  2.82it/s]
+  SNR=13dB | enh: SI-SDR=17.77 PESQ=2.662 STOI=0.940 | enhWER=0.010
+[F3] Fast-FullSubNet SNR=18dB: 100%
+ 30/30 [00:17<00:00,  2.75it/s]
+  SNR=18dB | enh: SI-SDR=21.28 PESQ=2.969 STOI=0.953 | enhWER=0.007
+[F3] Fast-FullSubNet SNR=21dB: 100%
+ 30/30 [00:17<00:00,  2.86it/s]
+  SNR=21dB | enh: SI-SDR=23.28 PESQ=3.143 STOI=0.960 | enhWER=0.007
+
+############### Whisper-FT combo 3 | Fast-FullSubNet ###############
+  using config: FullSubNet/recipes/dns_interspeech_2020/fast_fullsubnet/train_shrinkSize2.toml
+  preloading 128 noise files ...
+[F4] Training Fast-FullSubNet on clean VB train + MS-SNSD noise at SNRs [1, 3, 5, 8, 13, 18, 21] (1 epoch(s), bs=4) ...
+epoch 1/1: 100%
+ 75/75 [00:01<00:00, 50.22it/s]
+    step 50  loss 0.0820
+[F6] Fine-tuning Whisper on Fast-FullSubNet-enhanced clean-VB + MS-SNSD mixes @ SNRs [1, 3, 5, 8, 13, 18, 21] ...
+[build] Fast-FullSubNet enhance+feats (snr_mix): 100%
+ 150/150 [00:04<00:00, 38.26it/s]
+  built 150 examples (skipped 0 without transcript)
+Loading weights: 100%
+ 1259/1259 [00:00<00:00, 17019.41it/s]
+trainable params: 15,728,640 || all params: 1,559,219,200 || trainable%: 1.0088
+[F5/6 Whisper] epoch 1/1: 100%
+ 150/150 [00:29<00:00,  5.09it/s]
+    step 25  loss 0.8918
+    step 50  loss 1.6968
+    step 75  loss 0.5325
+    step 100  loss 1.5397
+    step 125  loss 0.6533
+    step 150  loss 1.4498
+[F1] Fast-FullSubNet inference: 100%
+ 30/30 [00:25<00:00,  1.97it/s]
+
+==== [F1] Fast-FullSubNet | enh=SNR-trained(F4) | Whisper-FT(combo3) | VB test ====
+SE (means):
+  SNR      noisy=9.288  enhanced=18.431
+  SI-SDR   noisy=9.281  enhanced=18.342
+  STOI     noisy=0.932  enhanced=0.947
+  PESQ     noisy=2.205  enhanced=2.943
+  ASR[clean   ] WER=0.007 CER=0.001 EM=0.933
+  ASR[noisy   ] WER=0.010 CER=0.003 EM=0.900
+  ASR[enhanced] WER=0.010 CER=0.003 EM=0.900
+[F3] Fast-FullSubNet SNR=1dB: 100%
+ 30/30 [00:18<00:00,  2.82it/s]
+  SNR= 1dB | enh: SI-SDR=9.21 PESQ=1.726 STOI=0.861 | enhWER=0.061
+[F3] Fast-FullSubNet SNR=3dB: 100%
+ 30/30 [00:18<00:00,  2.81it/s]
+  SNR= 3dB | enh: SI-SDR=10.40 PESQ=1.872 STOI=0.880 | enhWER=0.019
+[F3] Fast-FullSubNet SNR=5dB: 100%
+ 30/30 [00:18<00:00,  2.79it/s]
+  SNR= 5dB | enh: SI-SDR=11.57 PESQ=1.999 STOI=0.894 | enhWER=0.034
+[F3] Fast-FullSubNet SNR=8dB: 100%
+ 30/30 [00:17<00:00,  2.79it/s]
+  SNR= 8dB | enh: SI-SDR=13.84 PESQ=2.274 STOI=0.917 | enhWER=0.010
+[F3] Fast-FullSubNet SNR=13dB: 100%
+ 30/30 [00:17<00:00,  2.88it/s]
+  SNR=13dB | enh: SI-SDR=17.69 PESQ=2.661 STOI=0.939 | enhWER=0.010
+[F3] Fast-FullSubNet SNR=18dB: 100%
+ 30/30 [00:17<00:00,  2.78it/s]
+  SNR=18dB | enh: SI-SDR=21.35 PESQ=2.989 STOI=0.952 | enhWER=0.007
+[F3] Fast-FullSubNet SNR=21dB: 100%
+ 30/30 [00:17<00:00,  2.74it/s]
+  SNR=21dB | enh: SI-SDR=23.65 PESQ=3.170 STOI=0.963 | enhWER=0.007
+
+Done. Results in `whisper_ft_results`.
