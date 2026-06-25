@@ -12,13 +12,13 @@ File descriptions are given below, and the IPython notebook is intuitive. Feel f
 #
 #### File Description:
 
-* IASNLP_Project_SPINners.ipynb is the main code engine.
-* testset_txt.zip and trainset_txt.zip are the ground truth for ASR obtained from the VoiceBank Dataset here: https://datashare.ed.ac.uk/items/6ed35425-bf14-4d2b-93a1-0a4984952757
-* The results_small_test and results_large_test folders contain the image results of all small and large experiments obtained in the notebook.
-* full_log_small_test.txt and full_log_large_test.txt are the combined console output of all the small and large experiments in the notebook.
-* The results_analysis_small_test and results_analysis_large_test folders are generated after parsing full_log_small_test.txt and full_log_large_test.txt using se_results_small_test.py and se_results_large_test.py, respectively.
-* all_results_small_test.pkl and all_results_large_test.pkl contain the results from the all_results variable in the notebook for both the small and large tests (1st set of experiments with WHISPER Frozen).
-* all_results_whisper_trained_small_test.pkl contains the results for the whisper_ft_results variable in the notebook for the small test (2nd experiment with WHISPER Trainable).
+* **IASNLP_Project_SPINners.ipynb** is the main code engine.
+* **testset_txt.zip** and **trainset_txt.zip** are the ground truth for ASR obtained from the VoiceBank Dataset here: https://datashare.ed.ac.uk/items/6ed35425-bf14-4d2b-93a1-0a4984952757
+* The **results_small_test** and **results_large_test** folders contain the image results of all small and large experiments obtained in the notebook.
+* **full_log_small_test.txt** and **full_log_large_test.txt** are the combined console output of all the small and large experiments in the notebook.
+* The **results_analysis_small_test** and **results_analysis_large_test** folders are generated after parsing **full_log_small_test.txt** and **full_log_large_test.txt** using **se_results_small_test.py** and **se_results_large_test.py**, respectively.
+* **all_results_small_test.pkl** and **all_results_large_test.pkl** contains the results from the all_results variable in the notebook for both the small and large tests (1st set of experiments with WHISPER Frozen).
+* **all_results_whisper_trained_small_test.pkl** contains the results for the **whisper_ft_results** variable in the notebook for the small test (2nd experiment with WHISPER Trainable).
 #
 ### Authors:
 * Lammibert Sumer^ (s.lammibert@iitg.ac.in)
